@@ -1,6 +1,6 @@
 # FSAM Testing — Fingerprinting & Security Validation
 
-Security and fingerprinting validation testing for FSAM (Firmware Security and Access Management) across versions **FSAM3**, **FSAM4**, **3.15.63**, and fingerprinting-focused test campaigns.
+Security and fingerprinting validation testing for FSAM (Firmware Security and Access Management) across versions **FSAM3**, **FSAM4**, and fingerprinting-focused test campaigns.
 
 ---
 
